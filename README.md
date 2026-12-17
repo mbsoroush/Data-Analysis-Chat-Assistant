@@ -198,3 +198,7 @@ tests/              131 tests (fake LLM and fake BigQuery; no network needed)
 * The user-to-scope mapping is a YAML file; production would take it from signed identity claims.
 * The router is an LLM classifier and can misroute a question; the safety layers apply on every path regardless.
 * Free-tier Gemini quotas shape the model choices; a model may be rate-limited, in which case the agent fails over automatically.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
